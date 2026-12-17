@@ -1,3 +1,16 @@
+<p align="center">
+  <a href="https://github.com/LukasPoque/flutter_gpu_map">
+    <img src="https://raw.githubusercontent.com/LukasPoque/flutter_gpu_map/main/doc/images/tour.webp" width="560" alt="flutter_gpu_map: 3D Tiles, terrain, a city with 3D buildings and a globe in one Flutter widget">
+  </a>
+</p>
+
+> [!TIP]
+> **Want 3D Tiles on screen in a Flutter app?** Have a look at [`flutter_gpu_map`](https://github.com/LukasPoque/flutter_gpu_map): a map widget in pure Dart that streams and renders OGC 3D Tiles (also Cesium ion assets and Google's Photorealistic 3D Tiles) together with vector maps, terrain and a globe. It has no native binaries: one code base for Android, iOS, web, macOS, Linux and Windows.
+>
+> [Live demo](https://lukaspoque.github.io/flutter_gpu_map/) · [pub.dev](https://pub.dev/packages/flutter_gpu_map) · [Source](https://github.com/LukasPoque/flutter_gpu_map)
+>
+> It is a separate project with a different approach: it does not use Cesium Native. This package stays the binding for that library.
+
 # Cesium 3D Tiles
 
 ⚠️ **WARNING: This package is currently under active development and is not stable. APIs may change significantly between versions. Use at your own risk.** ⚠️
